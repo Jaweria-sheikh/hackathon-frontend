@@ -1,0 +1,20 @@
+// English text is used as the key. If a key is not listed here, the English text is shown.
+export const ur = {
+  Home: 'ہوم', Services: 'خدمات', 'Track Booking': 'بکنگ ٹریک کریں', 'Log in': 'لاگ اِن', 'Sign up': 'سائن اپ', 'Log out': 'لاگ آؤٹ', Dashboard: 'ڈیش بورڈ',
+  'One App for Everyday Services': 'روزمرہ خدمات کے لیے ایک ایپ',
+  'Book trusted home and healthcare professionals across Pakistan — verified, tracked and paid securely with Sahulat Wallet.': 'پاکستان بھر میں قابلِ اعتماد گھریلو اور صحت کے ماہرین بُک کریں — تصدیق شدہ، ٹریک شدہ اور سہولت والٹ سے محفوظ ادائیگی۔',
+  'Browse services': 'خدمات دیکھیں', 'Become a provider': 'پرووائیڈر بنیں', 'Home services': 'گھریلو خدمات', Healthcare: 'صحت کی خدمات', All: 'سب',
+  'Search services': 'خدمات تلاش کریں', 'Book now': 'ابھی بُک کریں', From: 'شروع', Wallet: 'والٹ', Balance: 'بیلنس', 'Top up': 'رقم شامل کریں',
+  Notifications: 'اطلاعات', 'Mark all as read': 'سب پڑھا ہوا کریں', Bookings: 'بکنگز', 'My bookings': 'میری بکنگز', Verified: 'تصدیق شدہ',
+  City: 'شہر', Area: 'علاقہ', 'Full address': 'مکمل پتہ', Date: 'تاریخ', Time: 'وقت', 'Notes (optional)': 'ہدایات (اختیاری)', 'Choose a provider': 'پرووائیڈر منتخب کریں',
+  'Pay and book': 'ادائیگی کریں اور بُک کریں', 'Cancel booking': 'بکنگ منسوخ کریں', Receipt: 'رسید', 'Print receipt': 'رسید پرنٹ کریں',
+  Email: 'ای میل', Password: 'پاس ورڈ', 'Full name': 'پورا نام', Phone: 'فون نمبر', Customer: 'کسٹمر', Provider: 'پرووائیڈر', Admin: 'ایڈمن',
+  'How it works': 'یہ کیسے کام کرتا ہے', 'Pick a service': 'سروس منتخب کریں', 'Choose your professional': 'اپنا ماہر چنیں', 'Track and pay securely': 'ٹریک کریں اور محفوظ ادائیگی کریں',
+  'Popular services': 'مقبول خدمات', 'Verified providers': 'تصدیق شدہ پرووائیڈرز', 'Sahulat Wallet': 'سہولت والٹ', 'Live tracking': 'لائیو ٹریکنگ', 'Urdu and English': 'اردو اور انگریزی',
+  Requested: 'درخواست دی گئی', Accepted: 'قبول', 'On the way': 'راستے میں', 'In Progress': 'کام جاری', Completed: 'مکمل', Cancelled: 'منسوخ',
+  'Welcome back': 'خوش آمدید', 'Active bookings': 'فعال بکنگز', 'Completed jobs': 'مکمل کام', 'Wallet balance': 'والٹ بیلنس', 'Recent bookings': 'حالیہ بکنگز', 'View all': 'سب دیکھیں',
+  'Tracking ID': 'ٹریکنگ آئی ڈی', Track: 'ٹریک کریں', 'Log in to your account': 'اپنے اکاؤنٹ میں لاگ اِن کریں', 'Create your account': 'اپنا اکاؤنٹ بنائیں',
+  'I need services': 'مجھے خدمات چاہئیں', 'I offer services': 'میں خدمات فراہم کرتا ہوں', Users: 'صارفین', Providers: 'پرووائیڈرز', Overview: 'جائزہ',
+  'Booking summary': 'بکنگ کا خلاصہ', 'Service charge': 'سروس چارج', Pending: 'زیر التوا', Approved: 'منظور شدہ', Rejected: 'مسترد', Approve: 'منظور کریں', Reject: 'مسترد کریں',
+  'Apply as provider': 'پرووائیڈر کے طور پر درخواست دیں', 'Scan to track this booking': 'اس بکنگ کو ٹریک کرنے کے لیے اسکین کریں', 'Booking history': 'بکنگ کی تاریخ',
+};
